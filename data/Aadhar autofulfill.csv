@@ -1,0 +1,162 @@
+I.no,Image Name,Name,DOB,Aadhar no.,Gender
+1,a001.jpg,Vaishnavi Vitthal Diddi,13-07-1986,3344 4844 4765,Female
+2,a002.jpg,Ambubai Ambadas Diddi,16-06-1973,8735 8514 3973,Female
+3,a003.jpg,Akhilesh Vishal Diddi,09-11-2016,2479 6907 6255,Male
+4,a004.jpg,Ganesh Vishnu Amle,09-07-1981,5582 3766 2828,Male
+5,a005.jpg,Rohit Ganesh Amle,10-08-2004,2050 8065 5296,MALE
+6,a006.jpg,Sangita Ganesh Amle,01-06-1983,5182 1397 9329,FEMALE
+7,a007.jpg,Vishal Ganesh Amle,27-02-2003,6885 2063 3474,MALE
+8,a008.jpg,Shraddha Ganesh Amle,01-02-2008,8736 7574 3550,FEMALE
+9,a009.jpg,Mahalaxmi Nagnath Gajul,05-08-1973,3250 3766 3194,FEMALE
+10,a010.jpg,Yelandi Latha,06-05-1986,2523 2939 1296,Female
+11,a011.jpg,Aruna Shriniwas Rajgiri,01-06-1979,2369 6026 0201,Female
+12,a012.jpg,Bhaskar Shriniwas Rajgiri,21-03-2001,4822 6888 1586,MALE
+13,a013.jpg,Aishwarya Bhanuchandra Rajgiri,26-07-2000,7373 6837 2463,Female
+14,a014.jpg,Bhanuchandra Shriniwas Rajgiri,02-10-1999,2359 2610 0733,Male
+15,a015.jpg,Saundarya Ashok Kamtam,21-10-2006,6786 8095 5526,Female
+16,a016.jpg,Sunita Krishnasa Pujari,08-03-1972,8649 8844 4012,Female
+17,a017.jpg,Kamala Takkalaki ,01-06-1967,6946 6389 0839,Female
+18,a018.jpg,Neha Dattadri Katkam,26-03-2004,4764 5327 5235,Female
+19,a019.jpg,Lakshmi Limbadri Katkam,15-06-1985,8456 6508 0689,Female
+20,a020.jpg,Lusha Limbadri Katkam,30-12-2003,6664 2476 6216,Female
+21,a021.jpg,Limbadri Narsaiya Katkam,01-01-1975,8849 6065 7200,Male
+22,a022.jpg,Nirvika Limbadri Katkam,01-01-2007,5131 6015 8801,Female
+23,a023.jpg,Basude Rakshnda,01-01-1997,3398 0071 8836,Female
+24,a024.jpg,Basude Vishal,01-01-1995,3798 6023 1010,Male
+25,a025.jpg,Basude Saraswathi,01-01-1972,5475 0263 9671,Female
+26,a026.jpg,Basude Mohan Lal,01-11-1970,8952 4321 9773,Male
+27,a027.jpg,Rangapur Deepika,15-08-1997,6835 8710 9056,Female
+28,a028.jpg,G Akhil Bai,01-01-2000,8475 2763 9213,Female
+29,a029.jpg,Lalitha Ravi Busa,01-10-1984,5147 8534 4083,Female
+30,a030.jpg,Ravi Narayana Busa ,08-06-1975,9980 8083 5298,Male
+31,a031.jpg,Preety Vyankatesh Ghanta,12-06-2007,4533 0164 9353,Female
+32,a032.jpg,Vyankatesh Ramchandra Ghanta,02-06-1984,6597 0835 5610,Male
+33,a033.jpg,Kavita Vyankatesh Ghanta,11-12-1985,8580 4432 5886,Female
+34,a034.jpg,Badrinath Vyankatesh Ghanta,02-09-2012,3463 2526 5818,Male
+35,a035.jpg,Bhupesh Doddi,10-05-1971,8764 7482 8858,Male
+36,a036.jpg,Vandana Shrinivas Bandagi,23-02-1973,9835 0432 4805,Female
+37,a037.jpg,Kriti Adaki,01-01-1975,2188 7435 8418,Female
+38,a038.jpg,Gandige Nagesh,19-12-1994,3098 8977 7385,Male
+39,a039.jpg,K Laxmi,01-01-2003,9237 0948 1702,Female
+40,a040.jpg,GADIGE MURALI,01-01-1995,4294 1587 1432,Male
+41,a041.jpg,P G Lavanya,25-01-2002,2807 0729 4002,Female
+42,a042.jpg,GADIGE SAROJA,19-12-1980,9732 8870 0729,Female
+43,a043.jpg,Sangeetha Shivaram,17-01-1976,5274 9065 8396,Female
+44,a044.jpg,Shivaram N Ghanathe,08-12-1969,9653 0106 1320,Male
+45,a045.jpg,Sangeetha,17-01-1976,5274 9065 8396,Female
+46,a046.jpg,Devaki Dinesh Raigirl,25-06-1996,5967 4540 2891,Female
+47,a047.jpg,Balvedant Balnagesh Rajgiri,20-06-2008,7848 1314 0473,Male
+48,a048.jpg,Ambika Santosh Mergu,16-09-1989,7672 0457 0025,Female
+49,a049.jpg,Dinesh Naganath Rajgiri,10-12-1985,3257 3620 6969,Male
+50,a050.jpg,Savitra Rajgiri,10-06-1970,8361 8393 6269,Female
+51,a051.jpg,Vaishali Doddi,1975,3381 6479 4034,Female
+52,a052.jpg,Niketan Bhupesh Doddi,01-11-1996,631577--6392,Male
+53,a053.jpg,Bhupesh Krishnahari Doddi,14-05-1971,8764 7482 8858,Male
+54,a054.jpg,Nilam Mahesh Ravan,14-03-1987,6744 7823 1344,FEMALE
+55,a055.jpg,Varad Mahesh Ravan,25-12-2009,4786 8906 4042,MALE
+56,a056.jpg,Vaishanavi Mahesh Ravan,24-05-2013,7247 2641 7779,FEMALE
+57,a057.jpg,Mahesh Maruti Ravan,09-04-1983,9464 9081 3665,MALE
+58,a058.jpg,Sangeeta Raju Gayakawad,1979,6848 5054 5735,FEMALE
+59,a059.jpg,Chetan Bondre,19-01-1997,2253 9497 4605,MALE
+60,a060.jpg,Madhuri Raju Chavan,04-12-1984,3349 6259 6362,Female
+61,a061.jpg,Bhagyashree Raju Nimbalakar,15-01-2005,3431 8369 9573,Female
+62,a062.jpg,Shivani Hanamant Bondre,01-01-2007,6086 0038 4940,Female
+63,a063.jpg,Vijayalaxmi Hanamant Bondre,01-01-1984,9829 1462 2779,Female
+64,a064.jpg,Lakshmi VIlakati,01-01-1984,7264 5701 8663,Female
+65,a065.jpg,Latha Shrinivas Jogu,1987,4977 0955 5941,Female
+66,a066.jpg,Srinivas Ramrao Jogu,1977,2054 9603 4856,Male
+67,a067.jpg,Vasam Vamshi Krishna,2001,8763 0031 7439,Male
+68,a068.jpg,Vasam Gouthami,22-11-2002,8985 8918 4223,Female
+69,a069.jpg,Laxmi Nagesh Pula,10-01-1988,5749 5512 4859,Female
+70,a070.jpg,Chippa Rajesh,25-04-1994,3127 2695 5208,Male
+71,a071.jpg,Chippa Divyarani,08-11-1999,9038 2125 3185,Female
+72,a072.jpg,Krishnaveni Balayya Pula,21-08-1992,3530 9699 0739,Female
+73,a073.jpg,Bhupendra Tipanna Agnur,19-03-1990,5064 9864 3564,Male
+74,a074.jpg,Jagdish Tippanna Agnur,23-04-1984,9120 2051 9934,Male
+75,a075.jpg,Sangeeta Vyankatesh Agnur,04-06-1994,8580 8444 0218,Female
+76,a076.jpg,Pallavi Bhupendra Agnur,21-12-1999,4497 6213 0548,Female
+77,a077.jpg,Nagamani Jagdish Agnur,31-01-1993,3129 1023 1612,Female
+78,a078.jpg,Vyankatesh Tippanna Agnur,01-05-1987,3210 9240 2551,Male
+79,a079.jpg,Siddheshwar Kunger,12-12-1993,8281 3140 7239,Male
+80,a080.jpg,Yamuna Dattatray Banda,07-12-1991,9815 2671 0392,Female
+81,a081.jpg,Uma Bhai Madigundi,01-01-1974,7904 9550 7853,Female
+82,a082.jpg,Madgundi Jayasri,15-04-1993,4057 9624 0314,Female
+83,a083.jpg,Anusha Kotkelli,2001,2589 7550 9719,Female
+84,a084.jpg,Maheshwari Ambarish Chanmal,14-07-2003,2092 5473 8594,Female
+85,a085.jpg,Laxmi Bhumayya Adam,28-09-1972,9345 9264 1085,Female
+86,a086.jpg,Mahesh Bhumayya Adam,20-12-1995,xxxxxxxx3513,Male
+87,a087.jpg,Ambika Umesh Kanaki,30-01-1993,7391 8299 2878,Female
+88,a088.jpg,Umesh Gopinath Kanaki,23-08-1992,4798 5327 8383,Male
+89,a089.jpg,Anuradha Kaichgundi,1968,3416 0320 6869,Female
+90,a090.jpg,Laxmibai Shrinivas Kechagundi,01-04-1976,5973 0347 2931,Female
+91,a091.jpg,Shrinivas Yemanna Kenchugundi,01-01-1966,3588 8351 6927,Male
+92,a092.jpg,Basude Aravind Kumar,01-07-1993,5921 6763 5515,Male
+93,a093.jpg,Kokkula Mallikarjun,1981,6950 6039 1248,Male
+94,a094.jpg,Kokkula Jyothi,1989,6511 7315 0625,Female
+95,a095.jpg,Kokkula Sridhar,04-08-2013,2127 4534 0763,Male
+96,a096.jpg,Kokkula Suguna,05-10-1962,5400 4176 7521,Female
+97,a097.jpg,Vinita Ramesh Nagula,15-01-2014,9173 4039 8623,Male
+98,a098.jpg,Ramesh Laxminarayan Nagula,08-12-1976,6134 4036 0202,Male
+99,a099.jpg,Lata Ramesh Nagula,1981,8073 8976 0611,Female
+100,a100.jpg,Viraj Ramesh Nagula,15-01-2014,6978 6053 5578,Male
+101,a101.jpg, Ramesh Laxminarayan Nagula,29-05-1905,6134 4036 0202,Male
+102,a102.jpg,Lata Ramesh Nagula,1981,8073 8976 0611,FEMALE
+103,a103.jpg,Kavita Vinod Bonakruti,21-03-1966,3462 5673 7807,FEMALE
+104,a104.jpg,Nilabai Bonakruti,01-01-1957,4927 3095 8852,FEMALE
+105,a105.jpg,Nidhi Bonakruti,01-01-1973,8456 5461 8716,FEMALE
+106,a106.jpg,Nandini Nandkumar Bonakruti,06-05-2001,7764 8562 3371,FEMALE
+107,a107.jpg,Shrinivas Dattatray Shankur,26-01-1971,8738 5081 1616,MALE
+108,a108.jpg,Balkisan Vishwanath Yemul,06-02-1959,7873 4182 9797,MALE
+109,a109.jpg,Vandana Shriniwas Shankur,03-10-1973,6481 0231 0858,Female
+110,a110.jpg,Devaki Prakash Bonakruti,10-07-1973,9760 3264 0551,Female
+111,a111.jpg,Ramadevi Pravin Bonakruti,26-06-1989,3275 1515 6359,Female
+112,a112.jpg,Parth Bonakruti,30-05-1997,3797 9779 7190,Male
+113,a113.jpg,Lavanya Krushnahari Ganapa,03-08-2004,-,Female
+114,a114.jpg,Deepa Krushnahari Ganapa,20-05-2008,7096 5465 9541,Female
+115,a115.jpg,Krushnahari Ganapa,05-07-1978,7341 3935 4856,Male
+116,a116.jpg,Divya Krushnahari Ganapa,11-08-2006,-,Female
+117,a117.jpg,Preeti Krushnahari Ganapa,22-08-2002,8136 0609 4035,Female
+118,a118.jpg,Rekha Krushnahari Ganapa,01-06-1981,3275 4197 9755,Female
+119,a119.jpg,Pallavi Narendra Nandal,18-04-1996,3147 6458 1709,Female
+120,a120.jpg,Radhakisan Nandal,01-01-1970,6211 9881 1558,Male
+121,a121.jpg,Sugana Radhakisan Nandal,01-01-1971,4603 8431 0351,Female
+122,a122.jpg,Narendra Nandal,01-01-1987,9356 3029 1495,Male
+123,a123.jpg,Kishor Kashinath Khuni,05-03-1987,6691 3584 7796,Male
+124,a124.jpg,Sunanada Ambadas Dandgal,01-11-1965,3629 6970 4460,Female
+125,a125.jpg,Narendra Dandgal,2001,7458 6222 2310,Male
+126,a126.jpg,Vidyashri Kishor Kuni,15-03-2017,4498 2151 7268,Female
+127,a127.jpg,Kavita Kishor Kuni,11-09-1993,8323 4634 4624,Female
+128,a128.jpg,Laxmi Kishor Kuni,25-09-2015,8335 1902 0561,Female
+129,a129.jpg,Ravi Kanaki,09-10-1988,8656 1912 1988,Male
+130,a130.jpg,Pooja Ravi Kanaki,02-08-1992,9477 5913 4646,Female
+131,a131.jpg,Siddharth Ravi Kanki,18-10-2017,7396 0647 8065,Male
+132,a132.jpg,Shashank Ravi Kanki,06-12-2015,8511 5716 6767,Male
+133,a133.jpg,Mone Tirumala,01-01-1994,6776 2789 8853,Female
+134,a134.jpg,Gangamma Kamurti,01-01-1949,8030 0648 1345,Female
+135,a135.jpg,Suvarna Narasappa Kamurti,05-03-1982,9162 9225 8661,Female
+136,a136.jpg,Narasappa Kamurti,01-01-1977,6121 1648 2000,Male
+137,a137.jpg,Chandrakala,01-01-1975,2345 1149 2808,Female
+138,a138.jpg,Uma Sudarshan Madgundi,12-01-1970,7401 9374 5755,Female
+139,a139.jpg,Bhagyashri Pravin Kamurti,01-05-1996,5999 5009 0391,Female
+140,a140.jpg,Lalita Ramesh Kanki,01-07-1974,5345 9563 5786,Female
+141,a141.jpg,Ramesh Kanaki,01-01-1972,9364 2660 0045,Male
+142,a142.jpg,Kokkula Mallikarjun,04-12-1981,6950 6039 1248,Male
+143,a143.jpg,Kokkula Jyothi,18-01-1989,6511 7315 0625,Female
+144,a144.jpg,Kokkula Sridhar,04-08-2013,2127 4534 0763,Male
+145,a145.jpg,Kokkula Suguna,01-01-1962,5400 4176 7521,Female
+146,a146.jpg,BASUDE RAKSHNDA,01-01-1997,3398 0071 8836,Female
+147,a147.jpg,Soumya Apayya Bugade,18-10-2005,2593 6827 5952,Female
+148,a148.jpg,Nagesh Bugade,04-03-1996,6867 5448 4032,Male
+149,a149.jpg,Lavanya Nagesh Bugade,24-06-1998,4325 2461 0106,Female
+150,a150.jpg,Butta Sandhya,28-08-1998,6099 1872 7949,Female
+151,a151.jpg,Madugundi Swamy Raju,12-10-2001,2169 2069 9976,Male
+152,a152.jpg,BASUDE VISHAL,01-01-1995,3798 6023 1010,Male
+153,a153.jpg,BASUDE MOHAN LAL,01-11-1970,8952 4321 9773,Male
+154,a154.jpg,BASUDE SARASWATHI,01-01-1972,5475 0263 9671,Female
+155,a155.jpg,Aditya Sadanand Meragu,03-02-2010,3680 5869 5779,Male
+156,a156.jpg,Savita Sadanand Meragu,27-11-1987,2812 2541 0603,Female
+157,a157.jpg,Sadanand Meragu,12-10-1980,8138 9628 7420,Male
+158,a158.jpg,Nama Sai Shreya,15-01-2011,3132 2818 8261,Female
+159,a159.jpg,Nama Sai Sharan,25-10-2009,9723 5046 2764,Male
+160,a160.jpg,Nama Pavani,05-05-1983,8797 2149 0112,Female
+161,a161.jpg,Boga Gangaram,01-06-1952,7768 4520 9022,Male
